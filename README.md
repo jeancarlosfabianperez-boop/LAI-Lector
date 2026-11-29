@@ -1,0 +1,1 @@
+LAI - Lector Alfanumérico Inteligente
